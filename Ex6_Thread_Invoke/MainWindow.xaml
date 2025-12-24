@@ -1,0 +1,13 @@
+﻿<Window x:Class="Ex6_Thread_Invoke.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ex6_Thread_Invoke"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="259" Width="374">
+    <Grid>
+        <Button Content="Long Computation" HorizontalAlignment="Left" Margin="66,37,0,0" VerticalAlignment="Top" Width="152" Height="32" Click="Button_Click"/>
+        <Label x:Name="MyLabel" Content="Press the button!" HorizontalAlignment="Center" Margin="0,87,0,57" Width="272"/>
+    </Grid>
+</Window>
